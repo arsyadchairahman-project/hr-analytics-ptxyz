@@ -2,9 +2,11 @@
 
 Analisis data HR untuk menjawab empat pertanyaan kepala HR: di mana karyawan paling banyak keluar, apakah yang keluar berkinerja rendah, apakah kinerja tinggi diikuti kenaikan gaji, dan apakah biaya gaji sesuai anggaran.
 
-**Tools:** MySQL (data cleaning dan analisis), Power BI (dashboard), PowerPoint (deck).
+**Tools:** MySQL (data cleaning dan analisis), Power BI (dashboard), Python/matplotlib (grafik README), PowerPoint (deck).
 
-![Dashboard](powerbi/images/dashboard.png)
+![Empat grafik utama](images/dashboard.png)
+
+Grafik di atas digambar ulang dengan Python (`scripts/charts.py`) dari hasil query yang sama. Versi Power BI ada di [`powerbi/`](powerbi/images/dashboard.png).
 
 ## Temuan utama
 
@@ -30,6 +32,7 @@ Ada delapan masalah yang ditangani sebelum analisis. Beberapa di antaranya:
 | Folder | Isi |
 |---|---|
 | `01_setup.sql` … `04_views.sql` | Query MySQL: import, cek kualitas data, analisis A–E, dan VIEW untuk Power BI |
+| `images/`, `scripts/` | Grafik README dan script Python pembuatnya |
 | `deck/` | Deck presentasi (`.pptx` dan `.pdf`) |
 | `powerbi/` | File dashboard Power BI (`.pbix`) dan gambar grafik |
 | `docs/` | Brief proyek: konteks, pertanyaan bisnis, data, dan batasan |
