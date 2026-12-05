@@ -29,6 +29,7 @@ Ada delapan masalah yang ditangani sebelum analisis. Beberapa di antaranya:
 
 | Folder | Isi |
 |---|---|
+| `01_setup.sql` … `04_views.sql` | Query MySQL: import, cek kualitas data, analisis A–E, dan VIEW untuk Power BI |
 | `deck/` | Deck presentasi (`.pptx` dan `.pdf`) |
 | `powerbi/` | File dashboard Power BI (`.pbix`) dan gambar grafik |
 | `docs/` | Brief proyek: konteks, pertanyaan bisnis, data, dan batasan |
