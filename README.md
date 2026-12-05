@@ -1,4 +1,4 @@
-# HR Analytics PT XYZ: Turnover, Kinerja, dan Gaji
+# Analisis Turnover Karyawan PT XYZ Berdasarkan Kinerja dan Kenaikan Gaji
 
 Analisis data HR untuk menjawab empat pertanyaan kepala HR: di mana karyawan paling banyak keluar, apakah yang keluar berkinerja rendah, apakah kinerja tinggi diikuti kenaikan gaji, dan apakah biaya gaji sesuai anggaran.
 
