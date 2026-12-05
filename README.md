@@ -8,6 +8,8 @@ Analisis data HR untuk menjawab empat pertanyaan kepala HR: di mana karyawan pal
 
 Grafik di atas digambar ulang dengan Python (`scripts/charts.py`) dari hasil query yang sama. Versi Power BI ada di [`powerbi/`](powerbi/images/dashboard.png).
 
+**[Buka versi interaktif ↗](https://arsyadchairahman-project.github.io/#hr)**: pilih pertanyaan, lalu arahkan kursor atau ketuk batang untuk melihat angkanya.
+
 ## Temuan utama
 
 | | Pertanyaan | Temuan |
